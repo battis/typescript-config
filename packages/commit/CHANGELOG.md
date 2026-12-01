@@ -2,6 +2,14 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.0.12](https://github.com/battis/typescript-config/compare/commit/0.0.11...commit/0.0.12) (2026-12-01)
+
+### Bug Fixes
+
+* check mutli-document pnpm-lock.yaml separately ([cb0d165](https://github.com/battis/typescript-config/commit/cb0d165aa8a305242e37e826e27a63c5c79ba104))
+* exclude CHANGELOG.md from linting until better config arrives ([df1a438](https://github.com/battis/typescript-config/commit/df1a4388c3073c55b93daf478b162e7039f77527))
+* update pre-commit and remove conflicting peer dependencies ([133ec13](https://github.com/battis/typescript-config/commit/133ec132b0eb1d503e6add62ccef04352c69d717))
+
 ## [0.0.11](https://github.com/battis/typescript-config/compare/commit/0.0.10...commit/0.0.11) (2026-10-13)
 
 ### Features

@@ -1,6 +1,6 @@
 {
   "name": "@battis/commit",
-  "version": "0.0.11",
+  "version": "0.0.12",
   "description": "@battis's commit linting configuration",
   "homepage": "https://github.com/battis/typescript-config/tree/main/packages/commit#readme",
   "repository": {
@@ -18,7 +18,7 @@
     "setup-commit": "./bin/setup-commit"
   },
   "scripts": {
-    "update":"pre-commit autoupdate -c ./template/dot.pre-commit-config.yaml --freeze",
+    "update": "pre-commit autoupdate -c ./template/dot.pre-commit-config.yaml --freeze",
     "release": "commit-and-tag-version --noBumpWhenEmptyChanges"
   },
   "dependencies": {
