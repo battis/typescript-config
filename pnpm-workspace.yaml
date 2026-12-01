@@ -13,7 +13,6 @@ packages:
 publicHoistPattern:
   - '*prettier*'
   - '*eslint*'
-  - '@commitlint/*'
   - commit-and-tag-version
   - lerna
   - monorepo-package-paths

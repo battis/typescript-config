@@ -18,6 +18,7 @@
     "setup-commit": "./bin/setup-commit"
   },
   "scripts": {
+    "update":"pre-commit autoupdate -c ./template/dot.pre-commit-config.yaml --freeze",
     "release": "commit-and-tag-version --noBumpWhenEmptyChanges"
   },
   "dependencies": {
@@ -28,8 +29,6 @@
     "ora": "catalog:prod"
   },
   "peerDependencies": {
-    "@commitlint/config-conventional": "21.x",
-    "@commitlint/config-pnpm-scopes": "21.x",
     "commit-and-tag-version": "13.x"
   }
 }
