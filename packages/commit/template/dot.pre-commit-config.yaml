@@ -21,6 +21,7 @@ repos:
     rev: d4df4cec471ce155946474590d7b95920f623ccb  # frozen: v0.24.2
     hooks:
       - id: markdownlint-cli2
+        exclude: CHANGELOG\.md
   - repo: https://github.com/digitalpulp/pre-commit-php
     rev: f9f30f819d34faa2375e7000822efab0ef677200  # frozen: 1.4.0
     hooks:
