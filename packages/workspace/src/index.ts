@@ -19,7 +19,6 @@ const versionrc: Init.FileHandlers.FileHandler = {
                 .relative(path.join(appRootPath.toString()), process.cwd())
                 .replace(/^[^/]+\//, '')
             ],
-            scope: [path.basename(process.cwd())],
             name: [pkg.name]
           }
         });

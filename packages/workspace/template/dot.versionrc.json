@@ -1,5 +1,5 @@
 {
   "path": ".",
   "tag-prefix": "$path/",
-  "releaseCommitMessageFormat": "chore($scope): $name@{{currentTag}}"
+  "releaseCommitMessageFormat": "chore: $name@{{currentTag}}"
 }
