@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.8.8](https://github.com/battis/typescript-config/compare/typescript-tricks/0.8.7...typescript-tricks/0.8.8) (2026-12-07)
+
+### Features
+
+* ascendingOrder() and descendingOrder() generic object sort by field ([675de12](https://github.com/battis/typescript-config/commit/675de1298fb09bddd4166143a42d0a26b464f6aa))
 ## [0.8.7](https://github.com/battis/typescript-config/compare/typescript-tricks/0.8.6...typescript-tricks/0.8.7) (2026-09-30)
 
 ### Features
