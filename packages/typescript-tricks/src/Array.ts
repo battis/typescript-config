@@ -23,3 +23,44 @@ export function isEntries<K extends Key = Key, V = unknown>(
       ))
   );
 }
+
+function sortByKey<
+  T extends object,
+  K extends keyof T = keyof T,
+  V extends any = any
+>(
+  list: T[],
+  comparator: <C extends T[K] | V>(a: C, b: C) => boolean,
+  key: K,
+  transform?: (prop: T[K]) => V
+) {
+  return list.sort((a, b) => {
+    const _a = transform ? transform(a[key]) : a[key];
+    const _b = transform ? transform(b[key]) : b[key];
+    if (comparator(_a, _b)) {
+      return 1;
+    } else if (_a == _b) {
+      return 0;
+    }
+    return -1;
+  });
+}
+
+function order<
+  T extends object,
+  K extends keyof T = keyof T,
+  V extends any = any
+>(comparator: <C extends T[K] | V>(a: C, b: C) => boolean) {
+  return (list: T[]) => ({
+    by: (key: K, transform?: (value: T[K]) => V) =>
+      sortByKey(list, comparator, key, transform)
+  });
+}
+
+export function ascendingOrder<T extends object>(list: T[]) {
+  return order<T>((a, b) => a > b)(list);
+}
+
+export function descendingOrder<T extends object>(list: T[]) {
+  return order<T>((a, b) => a < b)(list);
+}
