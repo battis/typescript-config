@@ -45,3 +45,17 @@ export function isRecord<
     ].reduce((result, T) => result && !(obj instanceof T), true)
   );
 }
+
+export type Primitive = string | number | boolean | bigint | symbol | null | undefined;
+export type BuiltIn = Primitive | Function | Date | RegExp;
+
+export type LeafTypes<RecordType, UnwrapArrays extends boolean = false> = RecordType extends BuiltIn
+  ? RecordType
+  : RecordType extends ReadonlyArray<infer U>
+    ? UnwrapArrays extends true
+      ? LeafTypes<U, UnwrapArrays>
+      : RecordType
+    : RecordType extends object
+      ? { [K in keyof RecordType]: LeafTypes<RecordType[K], UnwrapArrays> }[keyof RecordType]
+      : RecordType;
+export type SubTreeTypes<RecordType,UnwrapArrays extends boolean = false> = RecordType extends object ? RecordType[keyof RecordType] | LeafTypes<RecordType,UnwrapArrays> : RecordType;
