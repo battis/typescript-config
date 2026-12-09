@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.8.9](https://github.com/battis/typescript-config/compare/typescript-tricks/0.8.8...typescript-tricks/0.8.9) (2026-12-09)
+
+### Features
+
+* extract LeafTypes and SubTreeTypes of Records ([925a044](https://github.com/battis/typescript-config/commit/925a044af5c58dab3bd3cde4b8bef917a15695fb))
+
+### Bug Fixes
+
+* bump dependencies ([b9c7c21](https://github.com/battis/typescript-config/commit/b9c7c217474303da62a8cbdc553e245d3a43ee41))
 ## [0.8.8](https://github.com/battis/typescript-config/compare/typescript-tricks/0.8.7...typescript-tricks/0.8.8) (2026-12-07)
 
 ### Features
