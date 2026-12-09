@@ -1,5 +1,5 @@
 {
-  "extends": "@tsconfig/recommended",
+  "extends": "@tsconfig/node-lts/tsconfig.json",
   "compilerOptions": {
     "rootDir": "./src",
     "declaration": true,

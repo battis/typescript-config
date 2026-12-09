@@ -40,7 +40,7 @@
     "typescript": "catalog:prod"
   },
   "peerDependencies": {
-    "lerna": "9.x",
+    "lerna": "10.x",
     "monorepo-package-paths": "workspace:*",
     "npm-run-all": "4.x"
   }

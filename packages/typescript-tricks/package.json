@@ -28,7 +28,7 @@
     "prepack": "run-s build"
   },
   "devDependencies": {
-    "@tsconfig/recommended": "catalog:prod",
+    "@tsconfig/node-lts": "catalog:prod",
     "@types/jest": "catalog:prod",
     "commit-and-tag-version": "catalog:prod",
     "del-cli": "catalog:prod",

@@ -38,10 +38,9 @@
   },
   "devDependencies": {
     "@tsconfig/node-lts": "catalog:prod",
-    "@types/eslint-config-prettier": "^6.11.3",
-    "@types/eslint-plugin-markdown": "^2.0.2",
+    "@types/eslint-config-prettier": "~10.1.8",
     "@types/node": "catalog:prod",
-    "@typescript-eslint/utils": "^8.74.0",
+    "@typescript-eslint/utils": "^8.75.0",
     "commit-and-tag-version": "catalog:prod",
     "del-cli": "catalog:prod",
     "npm-run-all": "catalog:prod",
@@ -49,7 +48,7 @@
   },
   "peerDependencies": {
     "@eslint/js": "10.x",
-    "@eslint/markdown": "8.x",
+    "@eslint/markdown": "9.x",
     "eslint": "10.x",
     "eslint-config-prettier": "10.x",
     "eslint-plugin-html": "8.x",
