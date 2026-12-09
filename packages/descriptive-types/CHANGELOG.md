@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.3.3](https://github.com/battis/typescript-config/compare/descriptive-types/0.3.2...descriptive-types/0.3.3) (2026-12-09)
+
+### Bug Fixes
+
+* bump dependencies ([b9c7c21](https://github.com/battis/typescript-config/commit/b9c7c217474303da62a8cbdc553e245d3a43ee41))
 ## [0.3.2](https://github.com/battis/typescript-config/compare/descriptive-types/0.3.1...descriptive-types/0.3.2) (2026-11-24)
 
 ### Bug Fixes
