@@ -30,9 +30,10 @@
   },
   "dependencies": {
     "@battis/typescript-tricks": "workspace:*",
+    "@vvo/tzdb": "^6.211.0",
     "email-validator": "^2.0.4",
-    "is-timezone": "^1.0.1",
-    "is-valid-path": "^0.1.1"
+    "is-valid-path": "^0.1.1",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@tsconfig/node-lts": "catalog:prod",
