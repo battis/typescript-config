@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.8.11](https://github.com/battis/typescript-config/compare/typescript-tricks/0.8.10...typescript-tricks/0.8.11) (2026-12-10)
+
+### Features
+
+* add NestedKeyOf<RecordType> and NestedPathOf<RecordType> ([2212d19](https://github.com/battis/typescript-config/commit/2212d19ebb8bfe092b6ae1e63c14114b22b4e2db))
 ## [0.8.10](https://github.com/battis/typescript-config/compare/typescript-tricks/0.8.9...typescript-tricks/0.8.10) (2026-12-10)
 
 ### Bug Fixes
