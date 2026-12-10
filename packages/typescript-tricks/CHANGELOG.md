@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.8.10](https://github.com/battis/typescript-config/compare/typescript-tricks/0.8.9...typescript-tricks/0.8.10) (2026-12-10)
+
+### Bug Fixes
+
+* include DOM for some types ([3ae4cb8](https://github.com/battis/typescript-config/commit/3ae4cb8a37e50c02aaaa5905f333efc0109fad77))
+* loosen up exports for more flexibility ([a0b368d](https://github.com/battis/typescript-config/commit/a0b368db2e4754338d72a22e3e16a844b25bffb5))
 ## [0.8.9](https://github.com/battis/typescript-config/compare/typescript-tricks/0.8.8...typescript-tricks/0.8.9) (2026-12-09)
 
 ### Features
