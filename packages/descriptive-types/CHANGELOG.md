@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.3.4](https://github.com/battis/typescript-config/compare/descriptive-types/0.3.3...descriptive-types/0.3.4) (2026-12-10)
+
+### Bug Fixes
+
+* begin shift to zod-backing with isTimezone() ([d0b340a](https://github.com/battis/typescript-config/commit/d0b340a5b0e2ee030957accd9c230d7a68485636))
 ## [0.3.3](https://github.com/battis/typescript-config/compare/descriptive-types/0.3.2...descriptive-types/0.3.3) (2026-12-09)
 
 ### Bug Fixes
