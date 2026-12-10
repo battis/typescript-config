@@ -59,3 +59,24 @@ export type LeafTypes<RecordType, UnwrapArrays extends boolean = false> = Record
       ? { [K in keyof RecordType]: LeafTypes<RecordType[K], UnwrapArrays> }[keyof RecordType]
       : RecordType;
 export type SubTreeTypes<RecordType,UnwrapArrays extends boolean = false> = RecordType extends object ? RecordType[keyof RecordType] | LeafTypes<RecordType,UnwrapArrays> : RecordType;
+
+export type NestedKeyOf<RecordType, UnwrapArrays extends boolean = false> = RecordType extends object
+  ? RecordType extends BuiltIn
+    ? never
+    : RecordType extends Array<infer U>
+    ? UnwrapArrays extends true
+      ? NestedKeyOf<U>
+      : never
+    : {
+        [K in keyof RecordType]: K | NestedKeyOf<RecordType[K]>;
+      }[keyof RecordType]
+  : never;
+export type NestedPathOf<RecordType> = RecordType extends object
+  ? RecordType extends BuiltIn
+    ? never
+    : {
+        [K in keyof RecordType & (string | number)]: RecordType[K] extends object
+          ? `${K}` | `${K}.${NestedPathOf<RecordType[K]>}`
+          : `${K}`;
+      }[keyof RecordType & (string | number)]
+  : never;
