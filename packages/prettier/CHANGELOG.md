@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.0.12](https://github.com/battis/typescript-config/compare/prettier/2.0.11...prettier/2.0.12) (2026-12-11)
+
+### Bug Fixes
+
+* export file that exists ([9f17800](https://github.com/battis/typescript-config/commit/9f178006045e5b27770587dffd49d49ac3eb8928))
 ## [2.0.11](https://github.com/battis/typescript-config/compare/prettier/2.0.10...prettier/2.0.11) (2026-08-02)
 
 ### Bug Fixes
