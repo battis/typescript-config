@@ -15,7 +15,7 @@
   },
   "type": "module",
   "exports": {
-    ".": "./prettierrc.json",
+    ".": "./.prettierrc.json",
     "./package.json": "./package.json"
   },
   "bin": {
