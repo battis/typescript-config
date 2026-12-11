@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.8.12](https://github.com/battis/typescript-config/compare/typescript-tricks/0.8.11...typescript-tricks/0.8.12) (2026-12-11)
+
+### Features
+
+* configurable Leaf type ([747930c](https://github.com/battis/typescript-config/commit/747930c9ac6f429bef38eb2359331d1588058c6b))
 ## [0.8.11](https://github.com/battis/typescript-config/compare/typescript-tricks/0.8.10...typescript-tricks/0.8.11) (2026-12-10)
 
 ### Features
