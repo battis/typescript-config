@@ -1,4 +1,4 @@
 .*
-!.prettierc.json
+!.prettierrc.json
 /src/
 /tsconfig.json
