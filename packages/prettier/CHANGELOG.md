@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.0.13](https://github.com/battis/typescript-config/compare/prettier/2.0.12...prettier/2.0.13) (2026-12-12)
+
+### Bug Fixes
+
+* fix typo in npmignore ([96b1d5a](https://github.com/battis/typescript-config/commit/96b1d5ac93843564ab525778fa8f94d49612852f))
 ## [2.0.12](https://github.com/battis/typescript-config/compare/prettier/2.0.11...prettier/2.0.12) (2026-12-11)
 
 ### Bug Fixes
