@@ -30,7 +30,7 @@
   },
   "dependencies": {
     "@battis/typescript-tricks": "workspace:*",
-    "@vvo/tzdb": "^6.211.0",
+    "@vvo/tzdb": "^6.212.0",
     "email-validator": "^2.0.4",
     "is-valid-path": "^0.1.1",
     "zod": "^4.6.7"
