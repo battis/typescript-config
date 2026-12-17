@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.0.0](https://github.com/battis/typescript-config/compare/commit/0.0.12...commit/1.0.0) (2026-12-17)
+
+### Bug Fixes
+
+* specify pnpm-lock.yaml correctly ([811cfb8](https://github.com/battis/typescript-config/commit/811cfb82ddaed2c0e360aa45ad6748645f4bdbd9))
+
 ## [0.0.12](https://github.com/battis/typescript-config/compare/commit/0.0.11...commit/0.0.12) (2026-12-01)
 
 ### Bug Fixes
