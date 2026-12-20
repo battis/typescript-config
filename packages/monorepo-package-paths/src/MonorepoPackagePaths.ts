@@ -7,7 +7,6 @@ import { Colors } from '@qui-cli/colors';
 import { withDiff } from '@qui-cli/init/dist/Init/Confirm/withDiff.js';
 import * as Plugin from '@qui-cli/plugin';
 import { Root } from '@qui-cli/root';
-import { Validators } from '@qui-cli/validators';
 import { glob } from 'glob';
 import ora from 'ora';
 import YAML from 'yaml';
@@ -173,7 +172,7 @@ export async function run() {
               ? await input({
                   message: 'What type of repository is being used?',
                   default: 'git',
-                  validate: Validators.notEmpty
+                  validate: (val) => !!val && val.length > 0
                 })
               : monorepo.repository.type
         }

@@ -33,7 +33,6 @@
     "@qui-cli/init": "catalog:prod",
     "@qui-cli/plugin": "catalog:prod",
     "@qui-cli/root": "catalog:prod",
-    "@qui-cli/validators": "catalog:prod",
     "glob": "^15.0.5",
     "ora": "catalog:prod",
     "package-json-type": "catalog:common-peer",
