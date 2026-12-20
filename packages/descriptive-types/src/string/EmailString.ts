@@ -1,8 +1,8 @@
-import email from 'email-validator';
+import z from 'zod';
 
 /** A string that is an email address */
 export type EmailString = string;
 
 export function isEmailString(value: unknown): value is EmailString {
-  return !!value && typeof value === 'string' && email.validate(value);
+  return z.email().safeParse(value).success;
 }

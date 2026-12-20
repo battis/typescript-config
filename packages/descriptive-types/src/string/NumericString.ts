@@ -1,25 +1,12 @@
+import z from 'zod';
+
+const schema = z
+  .string()
+  .refine((val) => val.trim() !== '' && !Number.isNaN(Number(val)));
+
 /** A string that is a number */
-export type NumericString = string;
+export type NumericString = z.infer<typeof schema>;
 
 export function isNumericString(value?: unknown): value is NumericString {
-  return (
-    !!value &&
-    typeof value === 'string' &&
-    (((test: string) => {
-      try {
-        parseInt(test);
-        return true;
-      } catch (_) {
-        return false;
-      }
-    })(value) ||
-      ((test: string) => {
-        try {
-          parseFloat(test);
-          return true;
-        } catch (_) {
-          return false;
-        }
-      })(value))
-  );
+  return schema.safeParse(value).success;
 }
