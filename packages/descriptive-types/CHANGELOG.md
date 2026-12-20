@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.0.0](https://github.com/battis/typescript-config/compare/descriptive-types/0.3.4...descriptive-types/1.0.0) (2026-12-20)
+
+### Bug Fixes
+
+* limit external dependencies to zod (and tzdb, if needed) ([6eee185](https://github.com/battis/typescript-config/commit/6eee18599ef70dbfb6897447beb5a27a96dd7e12))
 ## [0.3.4](https://github.com/battis/typescript-config/compare/descriptive-types/0.3.3...descriptive-types/0.3.4) (2026-12-10)
 
 ### Bug Fixes
