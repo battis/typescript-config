@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.0.4](https://github.com/battis/typescript-config/compare/monorepo-package-paths/1.0.3...monorepo-package-paths/1.0.4) (2026-12-20)
+
+### Bug Fixes
+
+* remove deprecated dependency ([58e2a10](https://github.com/battis/typescript-config/commit/58e2a10c917dca0718e8a51a8a7ee985ff4d309c))
 ## [1.0.3](https://github.com/battis/typescript-config/compare/monorepo-package-paths/1.0.2...monorepo-package-paths/1.0.3) (2026-12-09)
 
 ### Bug Fixes
