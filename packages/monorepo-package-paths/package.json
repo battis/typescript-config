@@ -33,7 +33,7 @@
     "@qui-cli/init": "catalog:prod",
     "@qui-cli/plugin": "catalog:prod",
     "@qui-cli/root": "catalog:prod",
-    "glob": "^15.0.5",
+    "glob": "^15.0.9",
     "ora": "catalog:prod",
     "package-json-type": "catalog:common-peer",
     "yaml": "^2.9.1"
