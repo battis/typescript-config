@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.0.15](https://github.com/battis/typescript-config/compare/workspace/0.0.14...workspace/0.0.15) (2026-12-30)
+
+### Bug Fixes
+
+* bump dependencies (and restructure workspace catalogs) ([3650467](https://github.com/battis/typescript-config/commit/3650467154cd2dd26722192785ff056d824cfbb5))
 ## [0.0.14](https://github.com/battis/typescript-config/compare/workspace/0.0.13...workspace/0.0.14) (2026-12-04)
 
 ### Bug Fixes
