@@ -2,6 +2,15 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [3.1.0](https://github.com/battis/typescript-config/compare/eslint/3.0.10...eslint/3.1.0) (2026-12-30)
+
+### Features
+
+* add React linting to JSX/TSX files ([16cfa3a](https://github.com/battis/typescript-config/commit/16cfa3a519e5bff7ab39d4147e4d924ac0b32f2f))
+
+### Bug Fixes
+
+* bump dependencies (and restructure workspace catalogs) ([3650467](https://github.com/battis/typescript-config/commit/3650467154cd2dd26722192785ff056d824cfbb5))
 ## [3.0.10](https://github.com/battis/typescript-config/compare/eslint/3.0.9...eslint/3.0.10) (2026-12-09)
 
 ### Bug Fixes
