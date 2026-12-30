@@ -1,5 +1,5 @@
+import path from 'node:path';
 import { IPackageJson } from 'package-json-type';
-import path from 'path';
 
 export default async function importLocal(packageName: string) {
   return (
@@ -8,7 +8,7 @@ export default async function importLocal(packageName: string) {
         packageName,
         path.basename(packageName) != 'package.json' ? 'package.json' : ''
       ),
-      { assert: { type: 'json' }, with: { type: 'json' } }
+      { with: { type: 'json' } }
     )
   ).default as IPackageJson;
 }

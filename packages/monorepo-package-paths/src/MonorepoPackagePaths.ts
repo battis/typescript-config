@@ -1,6 +1,6 @@
 #!/usr/bin/env node
-import fs from 'fs';
-import path from 'path';
+import fs from 'node:fs';
+import path from 'node:path';
 import pkg from '@battis/import-package-json';
 import input from '@inquirer/input';
 import { Colors } from '@qui-cli/colors';
