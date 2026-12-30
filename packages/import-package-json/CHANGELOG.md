@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.1.14](https://github.com/battis/typescript-config/compare/import-package-json/0.1.13...import-package-json/0.1.14) (2026-12-30)
+
+### Bug Fixes
+
+* bump dependencies (and restructure workspace catalogs) ([3650467](https://github.com/battis/typescript-config/commit/3650467154cd2dd26722192785ff056d824cfbb5))
+* update to node@24/typescript@6 ([ca40016](https://github.com/battis/typescript-config/commit/ca40016530b63ffefad0ff7da9aa27b490c151cb))
 ## [0.1.13](https://github.com/battis/typescript-config/compare/import-package-json/0.1.12...import-package-json/0.1.13) (2026-11-24)
 
 ### Bug Fixes
