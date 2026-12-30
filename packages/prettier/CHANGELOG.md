@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.0.14](https://github.com/battis/typescript-config/compare/prettier/2.0.13...prettier/2.0.14) (2026-12-30)
+
+### Bug Fixes
+
+* bump dependencies (and restructure workspace catalogs) ([3650467](https://github.com/battis/typescript-config/commit/3650467154cd2dd26722192785ff056d824cfbb5))
 ## [2.0.13](https://github.com/battis/typescript-config/compare/prettier/2.0.12...prettier/2.0.13) (2026-12-12)
 
 ### Bug Fixes
