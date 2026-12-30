@@ -29,7 +29,7 @@
     "build:clean": "run-s clean",
     "build:compile": "tsc",
     "build:readme": "./scripts/toc",
-    "prepack": "run-s build",
+    "#prepack": "run-s build",
     "release": "commit-and-tag-version --noBumpWhenEmptyChanges"
   },
   "dependencies": {
