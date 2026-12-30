@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [1.0.6](https://github.com/battis/typescript-config/compare/monorepo-package-paths/1.0.5...monorepo-package-paths/1.0.6) (2026-12-30)
+
+### Bug Fixes
+
+* bump dependencies (and restructure workspace catalogs) ([3650467](https://github.com/battis/typescript-config/commit/3650467154cd2dd26722192785ff056d824cfbb5))
+* update to node@24/typescript@6 ([ca40016](https://github.com/battis/typescript-config/commit/ca40016530b63ffefad0ff7da9aa27b490c151cb))
 ## [1.0.5](https://github.com/battis/typescript-config/compare/monorepo-package-paths/1.0.4...monorepo-package-paths/1.0.5) (2026-12-21)
 
 ### Bug Fixes
