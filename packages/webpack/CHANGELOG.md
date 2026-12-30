@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [2.1.10](https://github.com/battis/typescript-config/compare/webpack/2.1.9...webpack/2.1.10) (2026-12-30)
+
+### Bug Fixes
+
+* bump dependencies (and restructure workspace catalogs) ([3650467](https://github.com/battis/typescript-config/commit/3650467154cd2dd26722192785ff056d824cfbb5))
 ## [2.1.9](https://github.com/battis/typescript-config/compare/webpack/2.1.8...webpack/2.1.9) (2026-12-09)
 
 ### Bug Fixes
