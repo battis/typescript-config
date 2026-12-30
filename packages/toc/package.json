@@ -39,17 +39,17 @@
     "@qui-cli/log": "catalog:prod",
     "@qui-cli/plugin": "catalog:prod",
     "change-case": "^5.4.4",
-    "prettier": "catalog:common-peer"
+    "prettier": "catalog:peers"
   },
   "devDependencies": {
-    "@battis/descriptive-types": "workspace:*",
+    "@battis/descriptive-types": "workspace:^",
+    "@battis/workspace": "workspace:^",
     "@qui-cli/markdown": "catalog:prod",
-    "@tsconfig/node-lts": "catalog:prod",
-    "@types/node": "catalog:prod",
-    "commit-and-tag-version": "catalog:prod",
-    "del-cli": "catalog:prod",
-    "npm-run-all": "catalog:prod",
-    "package-json-type": "catalog:common-peer",
-    "typescript": "catalog:prod"
+    "@tsconfig/node-lts": "catalog:dev",
+    "@types/node": "catalog:dev",
+    "del-cli": "catalog:dev",
+    "npm-run-all": "catalog:dev",
+    "package-json-type": "catalog:peers",
+    "typescript": "catalog:dev"
   }
 }

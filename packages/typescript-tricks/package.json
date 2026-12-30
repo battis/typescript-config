@@ -23,13 +23,13 @@
     "prepack": "run-s build"
   },
   "devDependencies": {
-    "@tsconfig/node-lts": "catalog:prod",
-    "@types/jest": "catalog:prod",
-    "commit-and-tag-version": "catalog:prod",
-    "del-cli": "catalog:prod",
-    "jest": "catalog:prod",
-    "npm-run-all": "catalog:prod",
-    "ts-jest": "catalog:prod",
-    "typescript": "catalog:prod"
+    "@battis/workspace": "workspace:^",
+    "@tsconfig/node-lts": "catalog:dev",
+    "@types/jest": "catalog:dev",
+    "del-cli": "catalog:dev",
+    "jest": "catalog:dev",
+    "npm-run-all": "catalog:dev",
+    "ts-jest": "catalog:dev",
+    "typescript": "catalog:dev"
   }
 }

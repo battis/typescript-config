@@ -18,8 +18,8 @@
     "setup-commit": "./bin/setup-commit"
   },
   "scripts": {
-    "update": "pre-commit autoupdate -c ./template/dot.pre-commit-config.yaml --freeze",
-    "release": "commit-and-tag-version --noBumpWhenEmptyChanges"
+    "release": "commit-and-tag-version --noBumpWhenEmptyChanges",
+    "update": "pre-commit autoupdate -c ./template/dot.pre-commit-config.yaml --freeze"
   },
   "dependencies": {
     "@qui-cli/colors": "catalog:prod",
@@ -29,6 +29,6 @@
     "ora": "catalog:prod"
   },
   "peerDependencies": {
-    "commit-and-tag-version": "13.x"
+    "commit-and-tag-version": "catalog:peers"
   }
 }

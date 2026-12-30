@@ -32,16 +32,16 @@
     "ora": "catalog:prod"
   },
   "devDependencies": {
-    "@tsconfig/node-lts": "catalog:prod",
-    "@types/node": "catalog:prod",
-    "commit-and-tag-version": "catalog:prod",
-    "del-cli": "catalog:prod",
-    "npm-run-all": "catalog:prod",
-    "typescript": "catalog:prod"
+    "@tsconfig/node-lts": "catalog:dev",
+    "@types/node": "catalog:dev",
+    "commit-and-tag-version": "catalog:dev",
+    "del-cli": "catalog:dev",
+    "npm-run-all": "catalog:dev",
+    "typescript": "catalog:dev"
   },
   "peerDependencies": {
     "lerna": "10.x",
-    "monorepo-package-paths": "workspace:*",
+    "monorepo-package-paths": "workspace:^",
     "npm-run-all": "4.x"
   }
 }

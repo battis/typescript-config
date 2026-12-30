@@ -38,16 +38,16 @@
     "@qui-cli/init": "catalog:prod"
   },
   "devDependencies": {
-    "@tsconfig/node-lts": "catalog:prod",
+    "@tsconfig/node-lts": "catalog:dev",
     "@types/dotenv-webpack": "^7.0.8",
-    "@types/node": "catalog:prod",
-    "commit-and-tag-version": "catalog:prod",
-    "copyfiles": "catalog:prod",
-    "del-cli": "catalog:prod",
-    "npm-run-all": "^4.1.5"
+    "@types/node": "catalog:dev",
+    "commit-and-tag-version": "catalog:dev",
+    "copyfiles": "catalog:dev",
+    "del-cli": "catalog:dev",
+    "npm-run-all": "catalog:dev"
   },
   "peerDependencies": {
-    "@tsconfig/node-lts": "catalog:prod",
+    "@tsconfig/node-lts": "catalog:dev",
     "copy-webpack-plugin": "*",
     "css-loader": "*",
     "css-minimizer-webpack-plugin": "*",
@@ -71,7 +71,7 @@
     "style-loader": "*",
     "terser-webpack-plugin": "*",
     "ts-loader": "*",
-    "typescript": "5.x",
+    "typescript": "*",
     "webpack": "5.x",
     "webpack-cli": "*",
     "webpack-dev-server": "*"

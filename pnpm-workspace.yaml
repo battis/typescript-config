@@ -8,6 +8,7 @@ allowBuilds:
   sharp: false
 minimumReleaseAgeExclude:
   - '@qui-cli/*'
+  - glob@15.0.20
 packages:
   - packages/*
 publicHoistPattern:
@@ -19,21 +20,9 @@ publicHoistPattern:
   - npm-run-all
 catalogs:
   prod:
-    # script utilities
-    commit-and-tag-version: ~13.1.2
-    copyfiles: ~2.4.1
-    del-cli: ~7.0.0
-    npm-run-all: ~4.1.5
-
-    # Node/TypeScript
-    typescript: ~5.9.3
-    '@types/node': ~24.13.6
-    '@tsconfig/node-lts': ~24.0.1
-    '@tsconfig/recommended': ~1.0.14
-
     # cli apps
-    '@inquirer/input': ^5.2.2
-    '@qui-cli/colors': ^3.2.6
+    '@inquirer/input': ^7.0.3
+    '@qui-cli/colors': ^3.2.7
     '@qui-cli/core': ^7.2.0
     '@qui-cli/init': ^2.0.2
     '@qui-cli/log': ^4.0.5
@@ -43,11 +32,25 @@ catalogs:
     '@qui-cli/shell': ^3.1.5
     ora: ~9.4.1
 
+  dev:
+    # Node/TypeScript
+    typescript: ^6.0.3
+    '@types/node': ^24.19.5
+    '@tsconfig/node-lts': ^24.0.1
+    '@tsconfig/recommended': ^1
+
+    # script utilities
+    commit-and-tag-version: ~13.1.2 # for root-level dev deps (eslint,prettier,monorepo)
+    copyfiles: ~2.4.1
+    del-cli: ~7.0.0
+    npm-run-all: ~4.1.5
+
     # unit tests
-    ts-jest: ^29.4.15
+    ts-jest: ^29.4.16
     jest: ^30.5.2
     '@types/jest': ^30.0.0
 
-  common-peer:
-    prettier: ^3.10.3
-    package-json-type: ^1.1.2
+  peers:
+    commit-and-tag-version: 13.x
+    prettier: ~3.10.3
+    package-json-type: ~1.1.2

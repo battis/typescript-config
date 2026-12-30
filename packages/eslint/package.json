@@ -37,14 +37,13 @@
     "@qui-cli/init": "catalog:prod"
   },
   "devDependencies": {
-    "@tsconfig/node-lts": "catalog:prod",
-    "@types/eslint-config-prettier": "~10.1.8",
-    "@types/node": "catalog:prod",
-    "@typescript-eslint/utils": "^8.76.0",
-    "commit-and-tag-version": "catalog:prod",
-    "del-cli": "catalog:prod",
-    "npm-run-all": "catalog:prod",
-    "typescript": "catalog:prod"
+    "@tsconfig/node-lts": "catalog:dev",
+    "@types/node": "catalog:dev",
+    "@typescript-eslint/utils": "^8.79.0",
+    "commit-and-tag-version": "catalog:dev",
+    "del-cli": "catalog:dev",
+    "npm-run-all": "catalog:dev",
+    "typescript": "catalog:dev"
   },
   "peerDependencies": {
     "@eslint/js": "10.x",

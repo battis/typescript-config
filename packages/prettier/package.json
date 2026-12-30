@@ -29,12 +29,12 @@
     "@qui-cli/init": "catalog:prod"
   },
   "devDependencies": {
-    "commit-and-tag-version": "catalog:prod"
+    "commit-and-tag-version": "catalog:dev"
   },
   "peerDependencies": {
     "@ianvs/prettier-plugin-sort-imports": "4.x",
     "@prettier/plugin-xml": "3.x",
-    "prettier": "catalog:common-peer",
+    "prettier": "catalog:peers",
     "prettier-plugin-ejs": "1.x",
     "prettier-plugin-jsdoc": "1.x",
     "prettier-plugin-packagejson": "3.x"

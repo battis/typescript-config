@@ -39,13 +39,13 @@
     "app-root-path": "^3.1.0"
   },
   "devDependencies": {
-    "@tsconfig/node-lts": "catalog:prod",
-    "@types/node": "catalog:prod",
-    "del-cli": "catalog:prod",
-    "npm-run-all": "catalog:prod",
-    "typescript": "catalog:prod"
+    "@tsconfig/node-lts": "catalog:dev",
+    "@types/node": "catalog:dev",
+    "del-cli": "catalog:dev",
+    "npm-run-all": "catalog:dev",
+    "typescript": "catalog:dev"
   },
   "peerDependencies": {
-    "commit-and-tag-version": "catalog:prod"
+    "commit-and-tag-version": "catalog:peers"
   }
 }

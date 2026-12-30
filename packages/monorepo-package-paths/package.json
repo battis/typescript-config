@@ -26,29 +26,28 @@
     "prepack": "run-s build"
   },
   "dependencies": {
-    "@battis/import-package-json": "workspace:*",
+    "@battis/import-package-json": "workspace:^",
     "@inquirer/input": "catalog:prod",
     "@qui-cli/colors": "catalog:prod",
     "@qui-cli/core": "catalog:prod",
     "@qui-cli/init": "catalog:prod",
     "@qui-cli/plugin": "catalog:prod",
     "@qui-cli/root": "catalog:prod",
-    "glob": "^15.0.9",
+    "glob": "^15.0.20",
     "ora": "catalog:prod",
-    "package-json-type": "catalog:common-peer",
+    "package-json-type": "catalog:peers",
     "yaml": "^2.9.1"
   },
   "devDependencies": {
-    "@tsconfig/node-lts": "catalog:prod",
-    "@types/glob": "^9.0.0",
-    "@types/node": "catalog:prod",
-    "commit-and-tag-version": "catalog:prod",
-    "del-cli": "catalog:prod",
-    "npm-run-all": "catalog:prod",
-    "typescript": "catalog:prod"
+    "@battis/workspace": "workspace:^",
+    "@tsconfig/node-lts": "catalog:dev",
+    "@types/node": "catalog:dev",
+    "del-cli": "catalog:dev",
+    "npm-run-all": "catalog:dev",
+    "typescript": "catalog:dev"
   },
   "peerDependencies": {
-    "prettier": "catalog:common-peer"
+    "prettier": "catalog:peers"
   },
   "peerDependenciesMeta": {
     "prettier": {
