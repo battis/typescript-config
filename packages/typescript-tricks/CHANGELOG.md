@@ -2,6 +2,11 @@
 
 All notable changes to this project will be documented in this file. See [commit-and-tag-version](https://github.com/absolute-version/commit-and-tag-version) for commit guidelines.
 
+## [0.8.14](https://github.com/battis/typescript-config/compare/typescript-tricks/0.8.13...typescript-tricks/0.8.14) (2026-12-31)
+
+### Bug Fixes
+
+* more flexible ArrayElement<T> ([fd95829](https://github.com/battis/typescript-config/commit/fd9582989a76b91a287ddd1de10ab09b71af5dbf))
 ## [0.8.13](https://github.com/battis/typescript-config/compare/typescript-tricks/0.8.12...typescript-tricks/0.8.13) (2026-12-30)
 
 ### Bug Fixes
