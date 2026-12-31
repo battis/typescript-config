@@ -1,4 +1,5 @@
 {
+  "private": true,
   "scripts": {
     "build": "run-s build:*",
     "build:compile": "lerna run build",
