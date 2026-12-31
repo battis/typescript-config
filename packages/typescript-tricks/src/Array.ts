@@ -1,8 +1,9 @@
 import { isKey, Key } from './Key';
 
 // https://stackoverflow.com/a/51399781/294171
-export type ArrayElement<ArrayType extends readonly unknown[]> =
-  ArrayType extends readonly (infer ElementType)[] ? ElementType : never;
+export type ArrayElement<T> = T extends readonly (infer ElementType)[]
+  ? ElementType
+  : never;
 
 export function isEntries<K extends Key = Key, V = unknown>(
   obj: unknown,
